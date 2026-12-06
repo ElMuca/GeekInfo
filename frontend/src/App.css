@@ -1,0 +1,130 @@
+.pagina {
+  min-height: 100vh;
+}
+
+.barra-navegacion {
+  align-items: center;
+  border-bottom: 1px solid #293346;
+  display: flex;
+  justify-content: space-between;
+  padding: 1.25rem max(6vw, 1.5rem);
+}
+
+.marca {
+  color: #f8fafc;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.barra-navegacion nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.barra-navegacion nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.barra-navegacion nav a:hover {
+  color: #a78bfa;
+}
+
+.presentacion {
+  padding: 6rem 1.5rem 5rem;
+  text-align: center;
+}
+
+.etiqueta {
+  color: #a78bfa;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.presentacion h1 {
+  color: #f8fafc;
+  font-size: clamp(3rem, 8vw, 5rem);
+  letter-spacing: -0.06em;
+  margin: 0.75rem 0;
+}
+
+.subtitulo,
+.texto-secundario {
+  color: #aebbd0;
+}
+
+.catalogo {
+  align-items: center;
+  background: #192234;
+  border: 1px solid #293346;
+  border-radius: 1rem;
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  margin: 0 auto 4rem;
+  max-width: 1000px;
+  padding: 2rem;
+  width: calc(100% - 3rem);
+}
+
+.catalogo h2 {
+  color: #f8fafc;
+  margin: 0.5rem 0;
+}
+
+.catalogo .etiqueta {
+  margin: 0;
+}
+
+.texto-secundario {
+  margin-bottom: 0;
+}
+
+.estado-api {
+  align-items: flex-start;
+  background: #111827;
+  border: 1px solid #293346;
+  border-radius: 0.75rem;
+  display: flex;
+  gap: 0.75rem;
+  max-width: 330px;
+  padding: 1rem;
+}
+
+.indicador {
+  background: #34d399;
+  border-radius: 50%;
+  flex: 0 0 0.6rem;
+  height: 0.6rem;
+  margin-top: 0.35rem;
+}
+
+.titulo-estado {
+  color: #f8fafc;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem;
+}
+
+.mensaje {
+  color: #aebbd0;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.mensaje.error {
+  color: #fca5a5;
+}
+
+@media (max-width: 700px) {
+  .presentacion {
+    padding: 4.5rem 1.5rem 3.5rem;
+  }
+
+  .catalogo {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
